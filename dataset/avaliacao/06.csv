@@ -1,0 +1,9 @@
+notebook,treino,modelo,janela,teste,falsos alertas/h,scans detectados
+06,lab + casa,RF v1,10 s,casa 05/12 (só normal),0.0,
+06,lab + casa,RF v1,10 s,casa 14/12 (5 scans reais),0.0,3/5
+06,lab + casa,RF v2,10 s,casa 05/12 (só normal),1.332099907493062,
+06,lab + casa,RF v2,10 s,casa 14/12 (5 scans reais),0.0,4/5
+06,lab + casa,RF v1,60 s,casa 05/12 (só normal),0.0,
+06,lab + casa,RF v1,60 s,casa 14/12 (5 scans reais),0.0,2/5
+06,lab + casa,RF v2,60 s,casa 05/12 (só normal),0.0,
+06,lab + casa,RF v2,60 s,casa 14/12 (5 scans reais),0.0,3/5

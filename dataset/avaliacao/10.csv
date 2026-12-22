@@ -1,0 +1,53 @@
+notebook,modelo,teste,scans detectados,latência mediana (s),falsos alertas/h,treino
+10,"RF v1, só lab, 10 s","scans do lab no CIC sexta, cenário A",110/110,5.6883275508880615,70.67940078540349,lab
+10,"RF v2, só lab, 10 s","scans do lab no CIC sexta, cenário A",110/110,5.832144141197205,16.831386303026665,lab
+10,"RF v1, lab + casa, 10 s","scans do lab no CIC sexta, cenário A",103/110,6.017634391784668,20.433675622493627,lab + casa
+10,"RF v2, lab + casa, 10 s","scans do lab no CIC sexta, cenário A",109/110,5.81170392036438,10.24789202951808,lab + casa
+10,"RF v1, só lab, 60 s","scans do lab no CIC sexta, cenário A",106/110,32.115386962890625,96.9512694428953,lab
+10,"RF v2, só lab, 60 s","scans do lab no CIC sexta, cenário A",105/110,33.74798798561096,12.483795745049298,lab
+10,"RF v1, lab + casa, 60 s","scans do lab no CIC sexta, cenário A",94/110,36.82588613033295,7.825663004359261,lab + casa
+10,"RF v2, lab + casa, 60 s","scans do lab no CIC sexta, cenário A",100/110,34.31139540672302,5.962409908083247,lab + casa
+10,Zeek como distribuído,"scans do lab no CIC sexta, cenário A",4/110,45.038965344429016,0.37265061925520293,lab
+10,"Zeek, época corrigida","scans do lab no CIC sexta, cenário A",57/110,0.0007498264312744141,0.0,lab
+10,Zeek sensível (5 portas),"scans do lab no CIC sexta, cenário A",85/110,0.00023102760314941406,0.24843374617013528,lab
+10,TRW por host,"scans do lab no CIC sexta, cenário A",6/110,8.022785186767578e-05,10.806867958400884,lab
+10,TRW por porta,"scans do lab no CIC sexta, cenário A",91/110,0.0001838207244873047,12.483795745049298,lab
+10,"RF v1, só lab, 10 s","scans do lab no CIC sexta, cenário B",110/110,4.930896043777466,70.18253329306322,lab
+10,"RF v2, só lab, 10 s","scans do lab no CIC sexta, cenário B",110/110,4.930896043777466,13.353313856644771,lab
+10,"RF v1, lab + casa, 10 s","scans do lab no CIC sexta, cenário B",110/110,5.15711772441864,19.750482820525754,lab + casa
+10,"RF v2, lab + casa, 10 s","scans do lab no CIC sexta, cenário B",110/110,5.15711772441864,6.7077111465936525,lab + casa
+10,"RF v1, só lab, 60 s","scans do lab no CIC sexta, cenário B",110/110,31.168858766555786,96.51651038709755,lab
+10,"RF v2, só lab, 60 s","scans do lab no CIC sexta, cenário B",110/110,31.168858766555786,12.421687308506764,lab
+10,"RF v1, lab + casa, 60 s","scans do lab no CIC sexta, cenário B",110/110,31.168858766555786,7.32879551201899,lab + casa
+10,"RF v2, lab + casa, 60 s","scans do lab no CIC sexta, cenário B",110/110,31.168858766555786,5.589759288828043,lab + casa
+10,Zeek como distribuído,"scans do lab no CIC sexta, cenário B",2/110,382.53993821144104,0.49686749234027056,lab
+10,"Zeek, época corrigida","scans do lab no CIC sexta, cenário B",57/110,0.0007498264312744141,0.0,lab
+10,Zeek sensível (5 portas),"scans do lab no CIC sexta, cenário B",85/110,0.00023102760314941406,0.37265061925520293,lab
+10,TRW por host,"scans do lab no CIC sexta, cenário B",19/110,4.00543212890625e-05,10.806867958400884,lab
+10,TRW por porta,"scans do lab no CIC sexta, cenário B",97/110,0.00012230873107910156,12.545904181591832,lab
+10,"RF v1, só lab, 10 s","scans do lab no CIC segunda, cenário A",107/110,3.6983296871185303,92.66926216704944,lab
+10,"RF v2, só lab, 10 s","scans do lab no CIC segunda, cenário A",106/110,3.6979693174362183,41.82472699139498,lab
+10,"RF v1, lab + casa, 10 s","scans do lab no CIC segunda, cenário A",101/110,4.394308805465698,12.170563097939159,lab + casa
+10,"RF v2, lab + casa, 10 s","scans do lab no CIC segunda, cenário A",106/110,3.764666199684143,7.598879497698054,lab + casa
+10,"RF v1, só lab, 60 s","scans do lab no CIC segunda, cenário A",108/110,30.64326775074005,119.17267114682558,lab
+10,"RF v2, só lab, 60 s","scans do lab no CIC segunda, cenário A",108/110,30.909499049186707,30.086620450235383,lab
+10,"RF v1, lab + casa, 60 s","scans do lab no CIC segunda, cenário A",99/110,31.29301881790161,7.104643432807124,lab + casa
+10,"RF v2, lab + casa, 60 s","scans do lab no CIC segunda, cenário A",103/110,30.861581325531006,4.81880163268657,lab + casa
+10,Zeek como distribuído,"scans do lab no CIC segunda, cenário A",4/110,45.038965821266174,0.4942360648909303,lab
+10,"Zeek, época corrigida","scans do lab no CIC segunda, cenário A",57/110,0.0007498264312744141,0.0,lab
+10,Zeek sensível (5 portas),"scans do lab no CIC segunda, cenário A",85/110,0.00023102760314941406,0.37067704866819773,lab
+10,TRW por host,"scans do lab no CIC segunda, cenário A",5/110,6.175041198730469e-05,11.49098850871413,lab
+10,TRW por porta,"scans do lab no CIC segunda, cenário A",90/110,0.00018298625946044922,13.715050800723317,lab
+10,"RF v1, só lab, 10 s","scans do lab no CIC segunda, cenário B",110/110,3.6979693174362183,92.48392364271534,lab
+10,"RF v2, só lab, 10 s","scans do lab no CIC segunda, cenário B",110/110,3.6979693174362183,39.724223715608524,lab
+10,"RF v1, lab + casa, 10 s","scans do lab no CIC segunda, cenário B",110/110,3.6979693174362183,11.67632703304823,lab + casa
+10,"RF v2, lab + casa, 10 s","scans do lab no CIC segunda, cenário B",110/110,3.6979693174362183,5.99261228680253,lab + casa
+10,"RF v1, só lab, 60 s","scans do lab no CIC segunda, cenário B",110/110,29.827516674995422,117.75174246026415,lab
+10,"RF v2, só lab, 60 s","scans do lab no CIC segunda, cenário B",110/110,29.156509399414062,29.83950241778992,lab
+10,"RF v1, lab + casa, 60 s","scans do lab no CIC segunda, cenário B",110/110,29.827516674995422,6.919304908473024,lab + casa
+10,"RF v2, lab + casa, 60 s","scans do lab no CIC segunda, cenário B",110/110,29.827516674995422,4.509904092129739,lab + casa
+10,Zeek como distribuído,"scans do lab no CIC segunda, cenário B",2/110,382.53993809223175,0.4942360648909303,lab
+10,"Zeek, época corrigida","scans do lab no CIC segunda, cenário B",57/110,0.0007498264312744141,0.0,lab
+10,Zeek sensível (5 portas),"scans do lab no CIC segunda, cenário B",85/110,0.00023102760314941406,0.37067704866819773,lab
+10,TRW por host,"scans do lab no CIC segunda, cenário B",19/110,4.00543212890625e-05,11.49098850871413,lab
+10,TRW por porta,"scans do lab no CIC segunda, cenário B",97/110,0.00012230873107910156,13.715050800723317,lab

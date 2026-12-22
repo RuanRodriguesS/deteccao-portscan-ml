@@ -1,0 +1,10 @@
+notebook,treino,detector,scans detectados,precisão,recall,F1,VP,FN,FP,latência mediana (s),falsos alertas/h,modelo,teste
+04,"lab, 6 sessões (rodízio)","RF v1, 10 s",110/110,0.9942594718714122,0.9897142857142858,0.9919816723940436,866,9,5,4.325000047683716,0.3431185665268776,"RF v1, 10 s","lab, 6 sessões (rodízio)"
+04,"lab, 6 sessões (rodízio)","RF v2, 10 s",110/110,0.9896551724137931,0.984,0.9868194842406877,861,14,9,4.325000047683716,0.5489897064430042,"RF v2, 10 s","lab, 6 sessões (rodízio)"
+04,"lab, 6 sessões (rodízio)","RF v1, 60 s",109/110,0.9963235294117647,0.9678571428571429,0.9818840579710145,271,9,1,28.960999965667725,0.06818181818181819,"RF v1, 60 s","lab, 6 sessões (rodízio)"
+04,"lab, 6 sessões (rodízio)","RF v2, 60 s",110/110,0.9890510948905109,0.9678571428571429,0.9783393501805054,271,9,3,29.06749999523163,0.20454545454545456,"RF v2, 60 s","lab, 6 sessões (rodízio)"
+04,"lab, 6 sessões (rodízio)",Zeek como distribuído,20/110,,,,–,–,–,2.203481674194336,0.0,Zeek como distribuído,"lab, 6 sessões (rodízio)"
+04,"lab, 6 sessões (rodízio)","Zeek, época corrigida",56/110,,,,–,–,–,0.0013976097106933594,0.0,"Zeek, época corrigida","lab, 6 sessões (rodízio)"
+04,"lab, 6 sessões (rodízio)",Zeek sensível (5 portas),82/110,,,,–,–,–,0.0008884668350219727,0.0,Zeek sensível (5 portas),"lab, 6 sessões (rodízio)"
+04,"lab, 6 sessões (rodízio)",TRW por host,10/110,,,,–,–,–,0.0004985332489013672,0.0,TRW por host,"lab, 6 sessões (rodízio)"
+04,"lab, 6 sessões (rodízio)",TRW por porta,88/110,,,,–,–,–,0.0008161067962646484,1.0981936715995735,TRW por porta,"lab, 6 sessões (rodízio)"

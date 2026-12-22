@@ -1,0 +1,19 @@
+notebook,treino,modelo,teste,scans detectados,latência mediana (s),falsos alertas/h
+07,lab,"RF v1, só lab, 10 s","scans do lab na casa 05/12, cenário A",109/110,4.583014011383057,20.597306217848754
+07,lab,"RF v2, só lab, 10 s","scans do lab na casa 05/12, cenário A",110/110,4.556825637817383,4.774577721657662
+07,lab,"RF v1, só lab, 60 s","scans do lab na casa 05/12, cenário A",107/110,32.75159549713135,22.818040041875573
+07,lab,"RF v2, só lab, 60 s","scans do lab na casa 05/12, cenário A",108/110,34.15199363231659,0.5551834560067049
+07,lab,Zeek como distribuído,"scans do lab na casa 05/12, cenário A",9/110,0.004484415054321289,0.16655503680201147
+07,lab,"Zeek, época corrigida","scans do lab na casa 05/12, cenário A",57/110,0.0007493495941162109,0.0
+07,lab,Zeek sensível (5 portas),"scans do lab na casa 05/12, cenário A",86/110,0.00023865699768066406,0.0
+07,lab,TRW por host,"scans do lab na casa 05/12, cenário A",6/110,0.00043332576751708984,4.663541030456322
+07,lab,TRW por porta,"scans do lab na casa 05/12, cenário A",92/110,0.00018537044525146484,5.995981324872413
+07,lab,"RF v1, só lab, 10 s","scans do lab na casa 05/12, cenário B",110/110,4.383793115615845,23.48426018908362
+07,lab,"RF v2, só lab, 10 s","scans do lab na casa 05/12, cenário B",110/110,4.383793115615845,1.8321054048221264
+07,lab,"RF v1, só lab, 60 s","scans do lab na casa 05/12, cenário B",110/110,31.482293367385864,29.702314896358715
+07,lab,"RF v2, só lab, 60 s","scans do lab na casa 05/12, cenário B",110/110,31.482293367385864,0.49966511040603445
+07,lab,Zeek como distribuído,"scans do lab na casa 05/12, cenário B",8/110,2.8035988807678223,0.0
+07,lab,"Zeek, época corrigida","scans do lab na casa 05/12, cenário B",57/110,0.0007493495941162109,0.0
+07,lab,Zeek sensível (5 portas),"scans do lab na casa 05/12, cenário B",86/110,0.00023865699768066406,0.0
+07,lab,TRW por host,"scans do lab na casa 05/12, cenário B",20/110,4.1484832763671875e-05,4.663541030456322
+07,lab,TRW por porta,"scans do lab na casa 05/12, cenário B",97/110,0.00013947486877441406,5.329761177664367

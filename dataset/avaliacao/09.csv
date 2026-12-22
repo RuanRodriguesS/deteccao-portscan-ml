@@ -1,0 +1,9 @@
+notebook,janela,modelo,janelas marcadas,FP,falsos alertas/h,só máquinas internas,treino,teste
+09,10 s,RF v1,6.18%,981,92.50085763293312,76.69296740994855,lab,CIC segunda (só normal)
+09,10 s,RF v2,2.16%,328,39.64322469982848,9.385934819897084,lab,CIC segunda (só normal)
+09,10 s,RF v1,0.61%,97,11.238421955403089,10.620926243567753,lab + casa,CIC segunda (só normal)
+09,10 s,RF v2,0.34%,51,5.927958833619211,5.680960548885078,lab + casa,CIC segunda (só normal)
+09,60 s,RF v1,17.14%,953,117.41273100616016,102.13552361396303,lab,CIC segunda (só normal)
+09,60 s,RF v2,4.61%,241,29.691991786447637,9.240246406570842,lab,CIC segunda (só normal)
+09,60 s,RF v1,1.01%,56,6.8993839835728945,6.406570841889117,lab + casa,CIC segunda (só normal)
+09,60 s,RF v2,0.69%,36,4.435318275154004,4.1889117043121145,lab + casa,CIC segunda (só normal)
